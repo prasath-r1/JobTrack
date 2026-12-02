@@ -1,5 +1,6 @@
 
  JobTrack – Job Application Tracker
+ ![JobTrack Dashboard](./screenshots/jobtrack-dashboard.png)
 
 A React-based web application that helps users organize, track, and manage their job applications in one place.
 
