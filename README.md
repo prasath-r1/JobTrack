@@ -55,16 +55,11 @@ A React-based web application that helps users organize, track, and manage their
 
 JobTrack was developed as a frontend development project to practice React concepts, state management, component-based development, and CRUD operations.
 
-<<<<<<< HEAD
+
+
  👨‍💻 Developer
 
 **Prasath**
 
 GitHub: https://github.com/prasath-r1
-=======
-## 👨‍💻 Developer
 
-**Prasath**
-
-GitHub: https://github.com/prasath-r1
->>>>>>> 05dd070ab83c05b3f57b1e1782c44800b3edaf3c
