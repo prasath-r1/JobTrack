@@ -1,16 +1,10 @@
-<<<<<<< HEAD
-JobTrack – Job Application Tracker
 
-A React-based web application that helps users organize, track, and manage their job applications in one place.
-
- 🚀 Features
-=======
  JobTrack – Job Application Tracker
 
 A React-based web application that helps users organize, track, and manage their job applications in one place.
 
 🚀 Features
->>>>>>> 05dd070ab83c05b3f57b1e1782c44800b3edaf3c
+
 
 - Add new job applications.
 - Edit existing application details.
